@@ -202,7 +202,7 @@ function Comment({ comment, postId, onDeleted }) {
                                         rows={3}
                                         autoFocus
                                         onChange={e => setEditBody(e.target.value)}
-                                        style={{ width: '100%', padding: '8px 10px', borderRadius: 8, border: `1.5px solid ${editError ? '#dc2626' : '#3b5998'}`, outline: 'none', fontSize: 14, fontFamily: 'inherit', resize: 'none', lineHeight: 1.5, boxSizing: 'border-box', background: '#fff' }}
+                                        style={{ width: '100%', padding: '8px 10px', borderRadius: 8, border: `1.5px solid ${editError ? '#dc2626' : '#3b5998'}`, outline: 'none', fontSize: 14, fontFamily: 'inherit', resize: 'none', lineHeight: 1.5, boxSizing: 'border-box', background: '#fff', color: '#1c1e21' }}
                                     />
                                     {editError && <p style={{ fontSize: 12, color: '#dc2626', margin: '4px 0 0' }}>{editError}</p>}
                                     <div style={{ display: 'flex', gap: 8, marginTop: 8, justifyContent: 'flex-end' }}>
@@ -236,7 +236,7 @@ function Comment({ comment, postId, onDeleted }) {
                                 <Avatar name={user.name} avatar={user.avatar} size={28} />
                                 <textarea value={replyText} rows={2} placeholder={`Responder para ${comment.author?.name}...`}
                                     onChange={e => setReplyText(e.target.value)}
-                                    style={{ flex: 1, padding: '8px 12px', borderRadius: 20, border: '1.5px solid #dddfe2', outline: 'none', fontSize: 13, fontFamily: 'inherit', resize: 'none', lineHeight: 1.4 }}
+                                    style={{ flex: 1, padding: '8px 12px', borderRadius: 20, border: '1.5px solid #dddfe2', outline: 'none', fontSize: 13, fontFamily: 'inherit', resize: 'none', lineHeight: 1.4, color: '#1c1e21', background: '#fff' }}
                                     onFocus={e => e.target.style.borderColor = '#3b5998'}
                                     onBlur={e => e.target.style.borderColor = '#dddfe2'}
                                 />
@@ -329,7 +329,7 @@ function CommentBox({ postId, postStatus }) {
             <div style={{ flex: 1 }}>
                 <textarea ref={textareaRef} value={commentText} rows={3} placeholder="Escreva um comentário..."
                     onChange={e => setCommentText(e.target.value)}
-                    style={{ width: '100%', padding: '10px 14px', borderRadius: 20, border: '1.5px solid #dddfe2', outline: 'none', fontSize: 14, fontFamily: 'inherit', resize: 'none', lineHeight: 1.5, boxSizing: 'border-box' }}
+                    style={{ width: '100%', padding: '10px 14px', borderRadius: 20, border: '1.5px solid #dddfe2', outline: 'none', fontSize: 14, fontFamily: 'inherit', resize: 'none', lineHeight: 1.5, boxSizing: 'border-box', color: '#1c1e21', background: '#fff' }}
                     onFocus={e => e.target.style.borderColor = '#3b5998'}
                     onBlur={e => e.target.style.borderColor = '#dddfe2'}
                 />
@@ -375,7 +375,7 @@ function EditPostModal({ post, onClose, onSaved }) {
         width: '100%', padding: '10px 14px', borderRadius: 8, fontSize: 14,
         border: `1.5px solid ${err ? '#dc2626' : '#dddfe2'}`,
         outline: 'none', fontFamily: 'inherit', boxSizing: 'border-box',
-        transition: 'border-color .15s',
+        transition: 'border-color .15s', color: '#1c1e21', background: '#fff',
     })
 
     return (

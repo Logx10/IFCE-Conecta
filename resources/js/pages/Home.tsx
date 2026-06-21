@@ -100,6 +100,7 @@ function EditPostModal({ post, onClose, onSaved }) {
     const inp = err => ({
         width: '100%', padding: '10px 14px', borderRadius: 8, fontSize: 14, boxSizing: 'border-box',
         border: `1.5px solid ${err ? '#dc2626' : '#dddfe2'}`, outline: 'none', fontFamily: 'inherit', transition: 'border-color .15s',
+        color: '#1c1e21', background: '#fff',
     })
 
     return (
@@ -178,6 +179,7 @@ function NewPostModal({ categories, onClose }) {
     const inp = err => ({
         width: '100%', padding: '10px 14px', borderRadius: 8, fontSize: 14, boxSizing: 'border-box',
         border: `1.5px solid ${err ? '#dc2626' : '#dddfe2'}`, outline: 'none', fontFamily: 'inherit', transition: 'border-color .15s',
+        color: '#1c1e21', background: '#fff',
     })
 
     return (
@@ -199,7 +201,7 @@ function NewPostModal({ categories, onClose }) {
                     </div>
                     <div style={{ marginBottom: 16 }}>
                         <label style={{ display: 'block', fontSize: 13, fontWeight: 600, color: '#1c1e21', marginBottom: 6 }}>Categoria *</label>
-                        <select value={categoryId} onChange={e => setCategoryId(e.target.value)} style={{ ...inp(errors.category), background: '#fff', cursor: 'pointer' }}>
+                        <select value={categoryId} onChange={e => setCategoryId(e.target.value)} style={{ ...inp(errors.category), color: '#1c1e21', background: '#fff', cursor: 'pointer' }}>
                             <option value="">Selecione uma categoria...</option>
                             {categories.map(cat => <option key={cat.id} value={cat.id}>{cat.icon} {cat.name}</option>)}
                         </select>

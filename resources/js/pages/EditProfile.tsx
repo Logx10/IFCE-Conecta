@@ -121,7 +121,7 @@ function AvatarSection({ user, onToast, onAvatarChange }) {
                                 width: '100%', padding: '10px 14px', borderRadius: 8, fontSize: 14,
                                 border: `1.5px solid ${error ? '#dc2626' : '#dddfe2'}`,
                                 outline: 'none', fontFamily: 'inherit', boxSizing: 'border-box',
-                                transition: 'border-color .15s',
+                                transition: 'border-color .15s', color: '#1c1e21', background: '#fff',
                             }}
                             onFocus={e => e.target.style.borderColor = '#3b5998'}
                             onBlur={e => e.target.style.borderColor = error ? '#dc2626' : '#dddfe2'}
@@ -183,6 +183,7 @@ function PersonalSection({ user, onToast, onUserChange }) {
         width: '100%', padding: '10px 14px', borderRadius: 8, fontSize: 14, boxSizing: 'border-box',
         border: `1.5px solid ${err ? '#dc2626' : '#dddfe2'}`, outline: 'none',
         fontFamily: 'inherit', transition: 'border-color .15s',
+        color: '#1c1e21', background: '#fff',
     })
 
     return (
@@ -341,6 +342,7 @@ function PasswordSection({ user, onToast }) {
                             width: '100%', padding: '10px 44px 10px 14px', borderRadius: 8, fontSize: 14,
                             border: `1.5px solid ${errors[field] ? '#dc2626' : '#dddfe2'}`,
                             outline: 'none', fontFamily: 'inherit', boxSizing: 'border-box', transition: 'border-color .15s',
+                            color: '#1c1e21', background: '#fff',
                         }}
                         onFocus={e => e.target.style.borderColor = '#3b5998'}
                         onBlur={e => e.target.style.borderColor = errors[field] ? '#dc2626' : '#dddfe2'}
