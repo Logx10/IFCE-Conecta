@@ -1,7 +1,7 @@
 // @ts-nocheck
 import { useState, useRef } from 'react'
 import { usePage, router } from '@inertiajs/react'
-import Navbar from '../Components/Navbar'
+import Navbar from '../components/Navbar'
 import { useLike } from '../hooks/useLike'
 import { apiFetch } from '../hooks/useApi'
 

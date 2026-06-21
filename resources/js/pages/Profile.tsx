@@ -1,6 +1,6 @@
 // @ts-nocheck
 import { useState } from 'react'
-import Navbar from '../Components/Navbar'
+import Navbar from '../components/Navbar'
 import { usePage, router } from '@inertiajs/react'
 
 function Avatar({ name, avatar, size = 40 }) {
